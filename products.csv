@@ -1,0 +1,30 @@
+Tienda;Código (SKU);Producto;Unidad;Stock inicial;Entradas;Salidas (consumo);Mermas;Stock actual;Stock mínimo;Stock máximo;Caducidad próxima;Coste unitario (€);Valor total (€);Estado;Fecha de última actualización
+kfes - Plaza España;CAF-001;Café en grano natural 1 kg;kg;8,0;11,0;14,0;1,0;4,0;4,0;12,0;15/06/2027;16,5;66,0;PEDIR;21/12/2026
+kfes - Plaza España;CAF-002;Café descafeinado molido 500 g;ud;5,0;4,0;4,0;0,0;5,0;3,0;10,0;20/05/2027;7,8;39,0;OK;21/12/2026
+kfes - Plaza España;LEC-001;Leche entera brik 1 L;L;24,0;51,0;50,0;4,0;21,0;18,0;20,0;12/02/2027;1,15;24,15;EXCESO;21/12/2026
+kfes - Plaza España;LEC-002;Bebida de avena barista 1 L;L;12,0;12,0;11,0;1,0;12,0;8,0;16,0;04/03/2027;1,85;22,200000000000003;OK;21/12/2026
+kfes - Plaza España;BOL-001;Croissant de mantequilla;ud;15,0;40,0;44,0;3,0;8,0;10,0;24,0;19/12/2026;0,65;5,2;PEDIR;21/12/2026
+kfes - Plaza España;BOL-002;Napolitana de chocolate;ud;12,0;30,0;27,0;2,0;13,0;8,0;20,0;19/12/2026;0,75;9,75;OK;21/12/2026
+kfes - Plaza España;BOL-003;Cookie de chocolate blanco;ud;10,0;24,0;21,0;1,0;12,0;8,0;24,0;24/12/2026;0,7;8,399999999999999;OK;21/12/2026
+kfes - Plaza España;BOL-004;Cookie de chocolate negro;ud;12,0;24,0;28,0;1,0;7,0;8,0;24,0;24/12/2026;0,7;4,8999999999999995;PEDIR;21/12/2026
+kfes - Plaza España;BEB-001;Agua mineral botella 500 ml;ud;24,0;48,0;42,0;0,0;30,0;20,0;48,0;15/11/2027;0,35;10,5;OK;21/12/2026
+kfes - Plaza España;BEB-002;Refresco de cola lata 330 ml;ud;18,0;24,0;26,0;0,0;16,0;12,0;36,0;30/08/2027;0,58;9,28;OK;21/12/2026
+kfes - Plaza España;BEB-003;Refresco de naranja lata 330 ml;ud;12,0;24,0;27,0;0,0;9,0;10,0;30,0;30/08/2027;0,58;5,22;PEDIR;21/12/2026
+kfes - Plaza España;DES-001;Vaso cartón 8 oz (50 ud);paq;6,0;4,0;7,0;0,0;3,0;4,0;8,0;-;3,4;10,2;PEDIR;21/12/2026
+kfes - Plaza España;DES-002;Tapa vaso 8 oz (50 ud);paq;5,0;4,0;3,0;0,0;6,0;4,0;8,0;-;1,9;11,399999999999999;OK;21/12/2026
+kfes - Plaza España;DES-003;Azúcar blanco en sobres (100 ud);paq;8,0;6,0;7,0;0,0;7,0;4,0;12,0;-;1,45;10,15;OK;21/12/2026
+kfes - Plaza Ramón y Cajal;CAF-001;Café en grano natural 1 kg;kg;6,0;10,0;10,0;1,0;5,0;4,0;10,0;15/06/2027;16,5;82,5;OK;21/12/2026
+kfes - Plaza Ramón y Cajal;CAF-002;Café descafeinado molido 500 g;ud;4,0;3,0;3,0;0,0;4,0;3,0;8,0;20/05/2027;7,8;31,2;OK;21/12/2026
+kfes - Plaza Ramón y Cajal;LEC-001;Leche entera brik 1 L;L;20,0;30,0;27,0;1,0;22,0;18,0;20,0;18/02/2027;1,15;25,299999999999997;EXCESO;21/12/2026
+kfes - Plaza Ramón y Cajal;LEC-002;Bebida de avena barista 1 L;L;10,0;8,0;11,0;1,0;6,0;8,0;14,0;04/03/2027;1,85;11,100000000000001;PEDIR;21/12/2026
+kfes - Plaza Ramón y Cajal;BOL-001;Croissant de mantequilla;ud;12,0;32,0;29,0;2,0;13,0;10,0;20,0;19/12/2026;0,65;8,450000000000001;OK;21/12/2026
+kfes - Plaza Ramón y Cajal;BOL-002;Napolitana de chocolate;ud;10,0;24,0;26,0;2,0;6,0;8,0;18,0;19/12/2026;0,75;4,5;PEDIR;21/12/2026
+kfes - Plaza Ramón y Cajal;BOL-003;Cookie de chocolate blanco;ud;8,0;18,0;19,0;1,0;6,0;8,0;20,0;24/12/2026;0,7;4,199999999999999;PEDIR;21/12/2026
+kfes - Plaza Ramón y Cajal;BOL-004;Cookie de chocolate negro;ud;10,0;18,0;16,0;1,0;11,0;8,0;20,0;24/12/2026;0,7;7,699999999999999;OK;21/12/2026
+kfes - Plaza Ramón y Cajal;BEB-001;Agua mineral botella 500 ml;ud;18,0;36,0;30,0;0,0;24,0;16,0;40,0;15/11/2027;0,35;8,399999999999999;OK;21/12/2026
+kfes - Plaza Ramón y Cajal;BEB-002;Refresco de cola lata 330 ml;ud;12,0;24,0;28,0;0,0;8,0;10,0;30,0;30/08/2027;0,58;4,64;PEDIR;21/12/2026
+kfes - Plaza Ramón y Cajal;BEB-003;Refresco de naranja lata 330 ml;ud;12,0;18,0;16,0;0,0;14,0;10,0;24,0;30/08/2027;0,58;8,12;OK;21/12/2026
+kfes - Plaza Ramón y Cajal;DES-001;Vaso cartón 8 oz (50 ud);paq;5,0;4,0;4,0;0,0;5,0;4,0;6,0;-;3,4;17,0;OK;21/12/2026
+kfes - Plaza Ramón y Cajal;DES-002;Tapa vaso 8 oz (50 ud);paq;4,0;4,0;3,0;0,0;5,0;4,0;6,0;-;1,9;9,5;OK;21/12/2026
+kfes - Plaza Ramón y Cajal;DES-003;Azúcar blanco en sobres (100 ud);paq;6,0;4,0;5,0;0,0;5,0;4,0;10,0;-;1,45;7,25;OK;21/12/2026
+kfes - Plaza España;TST-001;Producto de prueba 1 kg;kg;10,0;0,0;0,0;0,0;10,0;3,0;15,0;;5,5;55,0;OK;21/12/2026
